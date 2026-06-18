@@ -1,0 +1,5 @@
+* mantener el sistema operativo y las aplicaciones actualizadas
+*realizar copias de seguridad periodicas de la informacion
+*Implementar autenticación de dos factores (2FA)
+*Capacitar a los usuarios sobre riesgos como el phishing y el malware
+*Configurar correctamente los permisos de archivos y carpetas
